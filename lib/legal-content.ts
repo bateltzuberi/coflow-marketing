@@ -8,6 +8,8 @@
 // numbering). The one exception is the "cookieSettings" block: it is not
 // the lawyer's text but a link to the page where a visitor changes their
 // cookie answer, placed right after the two cookies it controls.
+// Terms 13.2's period was changed from 30 to 90 days by Batel on 2026-11-29
+// (one number everywhere: the studio's cancel screen and email say 90 too).
 
 export type LegalBlock =
   | { t: "h2" | "h3"; x: string }
@@ -22,7 +24,7 @@ export const LEGAL: Record<"terms" | "privacy", Record<"he" | "en", LegalDoc>> =
  "terms": {
   "he": {
    "title": "תנאי שימוש —Coflow",
-   "updated": "תאריך עדכון אחרון: 27/11/2026",
+   "updated": "תאריך עדכון אחרון: 29/11/2026",
    "blocks": [
     {
      "t": "h2",
@@ -278,7 +280,7 @@ export const LEGAL: Record<"terms" | "privacy", Record<"he" | "en", LegalDoc>> =
     },
     {
      "t": "p",
-     "x": "13.2 ייצוא ומחיקה: טרם המחיקה, ובתוך 30 יום ממועד סיום ההתקשרות, יתאפשר ללקוח לייצא את הנתונים שבבעלותו. לאחר מכן הנתונים יימחקו או יעברו אנונימיזציה מלאה, למעט מידע חשבונאי הנשמר 7 שנים כנדרש בדין. פגישות שנקבעו באמצעות השירות ונוספו ליומן Google מחובר יישארו ביומן זה."
+     "x": "13.2 ייצוא ומחיקה: טרם המחיקה, ובתוך 90 יום ממועד סיום ההתקשרות, יתאפשר ללקוח לייצא את הנתונים שבבעלותו. לאחר מכן הנתונים יימחקו או יעברו אנונימיזציה מלאה, למעט מידע חשבונאי הנשמר 7 שנים כנדרש בדין. פגישות שנקבעו באמצעות השירות ונוספו ליומן Google מחובר יישארו ביומן זה."
     },
     {
      "t": "h2",
@@ -335,7 +337,7 @@ export const LEGAL: Record<"terms" | "privacy", Record<"he" | "en", LegalDoc>> =
   },
   "en": {
    "title": "Terms of Use — Coflow",
-   "updated": "Last updated: 27/11/2026",
+   "updated": "Last updated: 29/11/2026",
    "blocks": [
     {
      "t": "h2",
@@ -591,7 +593,7 @@ export const LEGAL: Record<"terms" | "privacy", Record<"he" | "en", LegalDoc>> =
     },
     {
      "t": "p",
-     "x": "13.2 Export and deletion: prior to deletion, and within 30 days of termination, the customer will be able to export the data it owns. Thereafter the data will be deleted or anonymized, except for accounting data retained for 7 years as required by law. Meetings booked through the Service that were added to a connected Google Calendar will remain in that calendar."
+     "x": "13.2 Export and deletion: prior to deletion, and within 90 days of termination, the customer will be able to export the data it owns. Thereafter the data will be deleted or anonymized, except for accounting data retained for 7 years as required by law. Meetings booked through the Service that were added to a connected Google Calendar will remain in that calendar."
     },
     {
      "t": "h2",
